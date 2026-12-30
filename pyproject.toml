@@ -1,0 +1,13 @@
+[project]
+name = "literal-labs-bench"
+version = "0.1.0"
+description = "Laptop small-model reliability benchmark: where lower precision starts to break"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

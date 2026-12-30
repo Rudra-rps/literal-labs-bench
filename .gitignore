@@ -1,0 +1,8 @@
+results/demo*
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+tools/
+work/
+results_run.log
