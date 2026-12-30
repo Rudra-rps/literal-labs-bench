@@ -91,20 +91,19 @@ Measured 2026-12-30 on a Windows 11 laptop: Intel Core i5-13450HX, 23.8 GB RAM, 
 (6 GB), Ollama 0.40.26, llama.cpp b13815 for quantization. 30 tasks per model, seed 7. Raw per-task output is
 in [`results/results.json`](results/results.json).
 
-| Model | Bits | File GB | Loaded GB | JSON valid | Alert right | Fully correct | L1 copy | L2 convert | L3 distractors | Median latency* |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3.5 0.8B bf16 | 16 | 1.64 | n/a† | 96.7% | 46.7% | 23.3% | 70% | 0% | 0% | 0.89 s† |
-| Qwen3.5 0.8B Q8_0 | 8 | 0.97 | 1.00 | 96.7% | 50.0% | 23.3% | 70% | 0% | 0% | 0.88 s |
-| Qwen3.5 0.8B Q4_K_M | 4 | 0.70 | 0.74 | 100% | 56.7% | 26.7% | 80% | 0% | 0% | 0.74 s |
-| Qwen3.5 0.8B Q3_K_M | 3 | 0.64 | 0.68 | 100% | 63.3% | 20.0% | 60% | 0% | 0% | 0.72 s |
-| **Qwen3.5 0.8B Q2_K** | **2** | **0.59** | **0.64** | **10.0%** | **0%** | **0%** | **0%** | **0%** | **0%** | 2.74 s‡ |
-| Qwen3.5 4B Q4_K_M (reference) | 4 | 3.10 | n/a† | 100% | 80.0% | 56.7% | 80% | 50% | 40% | 1.67 s† |
+| Model | Bits | File GB | Loaded GB | JSON valid | Alert right | Fully correct | L1 copy | L2 convert | L3 distractors | Median latency* | Median tok/s |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3.5 0.8B bf16 | 16 | 1.64 | 1.65 | 96.7% | 46.7% | 23.3% | 70% | 0% | 0% | 0.75 s | 95 |
+| Qwen3.5 0.8B Q8_0 | 8 | 0.97 | 1.00 | 96.7% | 50.0% | 23.3% | 70% | 0% | 0% | 0.53 s | 138 |
+| Qwen3.5 0.8B Q4_K_M | 4 | 0.70 | 0.74 | 100% | 56.7% | 26.7% | 80% | 0% | 0% | 0.44 s | 172 |
+| Qwen3.5 0.8B Q3_K_M | 3 | 0.64 | 0.68 | 100% | 63.3% | 20.0% | 60% | 0% | 0% | 0.45 s | 173 |
+| **Qwen3.5 0.8B Q2_K** | **2** | **0.59** | **0.64** | **10.0%** | **0%** | **0%** | **0%** | **0%** | **0%** | 1.59 s† | 196 |
+| Qwen3.5 4B Q4_K_M (reference) | 4 | 3.10 | 2.88 | 100% | 80.0% | 56.7% | 80% | 50% | 40% | 1.33 s | 56 |
 
-\* Excludes model-load time. Everything ran on the GPU.
-† Another program was using Ollama during this run and kept evicting these two models (14 and 30 reloads), so
-their loaded size could not be read and their latency is less reliable. Accuracy is unaffected: decoding is
-greedy with a fixed seed.
-‡ Slower only because the 2-bit model rambles until the 300-token cap instead of stopping.
+\* Excludes model-load time. Every model ran fully on the GPU, with no other program using Ollama during
+the run (0 reloads for every model). An earlier run made while another program was using Ollama gave exactly
+the same accuracy for every model, as expected with greedy decoding and a fixed seed; only its latency differed.
+† Slower only because the 2-bit model rambles until the 300-token cap instead of stopping.
 
 ### What it shows
 
@@ -112,7 +111,9 @@ greedy with a fixed seed.
    (97-100%) and accuracy moves within noise (20-27% fully correct). At 2 bits it falls off: 10% valid JSON,
    0% correct, output like `{"max_c": "number", "readings_c": "number"} {" {" {"`. The 3-bit file is only 8%
    bigger than the 2-bit one.
-2. **4 bits is free here.** Q4_K_M is 43% of the bf16 file size with no measurable loss on this task.
+2. **4 bits is free here, and faster.** Q4_K_M is 43% of the bf16 file size with no measurable loss on this
+   task, and generates 1.8x faster (172 vs 95 tokens/s; median answer 0.44 s vs 0.75 s). Below 4 bits
+   there is almost no further speed gain to trade for the lost accuracy.
 3. **Precision isn't the only limit.** The 0.8B model can't do the Fahrenheit conversion at any precision
    (0% on L2 and L3, even at 16 bits). The 4B model at 4 bits (3.1 GB) gets 50% of those. Spending the memory
    on more parameters helped more than spending it on more bits per parameter.

@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-30T16:53:53",
+  "started": "2026-12-30T17:38:11",
   "hardware": {
     "os": "Windows 11",
     "python": "3.13.5",
@@ -13,8 +13,8 @@
     {
       "model": "qwen3.5:0.8b-bf16",
       "file_size_gb": 1.64,
-      "loaded_size_gb": null,
-      "loaded_vram_gb": null,
+      "loaded_size_gb": 1.65,
+      "loaded_vram_gb": 1.65,
       "summary": {
         "n": 30,
         "errors": 0,
@@ -23,10 +23,10 @@
         "correct_pct": 23.3,
         "readings_ok_pct": 30.0,
         "alert_ok_pct": 46.7,
-        "reloads": 14,
-        "latency_median_s": 0.886,
-        "latency_p90_s": 1.026,
-        "tokens_per_s_median": 87.0,
+        "reloads": 0,
+        "latency_median_s": 0.746,
+        "latency_p90_s": 0.886,
+        "tokens_per_s_median": 95.2,
         "correct_L1_pct": 70.0,
         "correct_L2_pct": 0.0,
         "correct_L3_pct": 0.0
@@ -43,10 +43,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.615,
-          "tokens_per_s": 84.4,
+          "wall_s": 0.837,
+          "tokens_per_s": 84.1,
           "eval_tokens": 65,
-          "load_s": 14.638,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"GW-3471\", \"readings_c\": {\"temp_inlet\": 62.6, \"temp_ambient\": 70.0, \"temp_motor\": 29.8}, \"max_c\": 70.0, \"alert\": false}"
         },
         {
@@ -60,8 +60,8 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.68,
-          "tokens_per_s": 88.5,
+          "wall_s": 0.681,
+          "tokens_per_s": 89.0,
           "eval_tokens": 55,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-3028\", \"readings_c\": {\"temp_inlet\": 90.7, \"temp_motor\": 89.3}, \"max_c\": 90.7, \"alert\": false}"
@@ -77,10 +77,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.572,
-          "tokens_per_s": 89.2,
+          "wall_s": 0.516,
+          "tokens_per_s": 94.8,
           "eval_tokens": 44,
-          "load_s": 0.007,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"PUMP-3363\", \"readings_c\": {\"temp_motor\": 91.0}, \"max_c\": 91.0, \"alert\": true}"
         },
         {
@@ -94,10 +94,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.737,
-          "tokens_per_s": 88.3,
+          "wall_s": 0.639,
+          "tokens_per_s": 96.7,
           "eval_tokens": 55,
-          "load_s": 0.008,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"CNC-1976\", \"readings_c\": {\"temp_ambient\": 36.5, \"temp_motor\": 44.7}, \"max_c\": 44.7, \"alert\": false}"
         },
         {
@@ -111,10 +111,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.695,
-          "tokens_per_s": 88.1,
+          "wall_s": 0.613,
+          "tokens_per_s": 97.7,
           "eval_tokens": 55,
-          "load_s": 0.018,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"RTU-3945\", \"readings_c\": {\"temp_motor\": 32.1, \"temp_inlet\": 60.9}, \"max_c\": 60.9, \"alert\": false}"
         },
         {
@@ -128,10 +128,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.818,
-          "tokens_per_s": 88.2,
+          "wall_s": 0.774,
+          "tokens_per_s": 94.4,
           "eval_tokens": 67,
-          "load_s": 0.008,
+          "load_s": 0.004,
           "output": "{\"device_id\": \"PLC-9387\", \"readings_c\": {\"temp_outlet\": 69.9, \"temp_inlet\": 62.2, \"temp_ambient\": 80.7}, \"max_c\": 80.7, \"alert\": false}"
         },
         {
@@ -145,10 +145,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.83,
-          "tokens_per_s": 88.8,
+          "wall_s": 0.766,
+          "tokens_per_s": 93.9,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"CNC-9137\", \"readings_c\": {\"temp_inlet\": 21.5, \"temp_outlet\": 54.8, \"temp_ambient\": 34.7}, \"max_c\": 54.8, \"alert\": false}"
         },
         {
@@ -162,10 +162,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.688,
-          "tokens_per_s": 88.6,
+          "wall_s": 0.636,
+          "tokens_per_s": 95.9,
           "eval_tokens": 56,
-          "load_s": 0.007,
+          "load_s": 0.005,
           "output": "{\"device_id\": \"PUMP-6685\", \"readings_c\": {\"temp_outlet\": 67.4, \"temp_ambient\": 39.7}, \"max_c\": 67.4, \"alert\": false}"
         },
         {
@@ -179,10 +179,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.879,
-          "tokens_per_s": 81.8,
+          "wall_s": 0.747,
+          "tokens_per_s": 96.1,
           "eval_tokens": 67,
-          "load_s": 0.008,
+          "load_s": 0.004,
           "output": "{\"device_id\": \"PUMP-7405\", \"readings_c\": {\"temp_inlet\": 65.7, \"temp_outlet\": 79.0, \"temp_ambient\": 64.7}, \"max_c\": 79.0, \"alert\": false}"
         },
         {
@@ -196,10 +196,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.689,
-          "tokens_per_s": 88.3,
+          "wall_s": 0.671,
+          "tokens_per_s": 97.3,
           "eval_tokens": 56,
-          "load_s": 0.006,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"RTU-3472\", \"readings_c\": {\"temp_outlet\": 18.5, \"temp_inlet\": 26.0}, \"max_c\": 26.0, \"alert\": false}"
         },
         {
@@ -213,10 +213,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.724,
-          "tokens_per_s": 82.8,
+          "wall_s": 0.643,
+          "tokens_per_s": 95.7,
           "eval_tokens": 55,
-          "load_s": 0.006,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"PLC-3386\", \"readings_c\": {\"temp_ambient\": 47.2, \"temp_motor\": 78.8}, \"max_c\": 78.8, \"alert\": false}"
         },
         {
@@ -230,10 +230,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.715,
-          "tokens_per_s": 87.3,
+          "wall_s": 0.646,
+          "tokens_per_s": 95.4,
           "eval_tokens": 57,
-          "load_s": 0.008,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"PLC-4420\", \"readings_c\": {\"temp_inlet\": 54.3, \"temp_motor\": 137.1}, \"max_c\": 137.1, \"alert\": false}"
         },
         {
@@ -247,10 +247,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.877,
-          "tokens_per_s": 86.7,
+          "wall_s": 0.783,
+          "tokens_per_s": 96.7,
           "eval_tokens": 71,
-          "load_s": 0.008,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"PUMP-6109\", \"readings_c\": {\"temp_outlet\": 201.0, \"temp_inlet\": 203.7, \"temp_ambient\": 194.9}, \"max_c\": 203.7, \"alert\": false}"
         },
         {
@@ -264,10 +264,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.995,
-          "tokens_per_s": 84.5,
+          "wall_s": 0.878,
+          "tokens_per_s": 95.3,
           "eval_tokens": 79,
-          "load_s": 0.008,
+          "load_s": 0.004,
           "output": "{\"device_id\": \"PLC-5278\", \"readings_c\": {\"temp_outlet\": 93.7, \"temp_motor\": 183.7, \"temp_ambient\": 69.6, \"temp_inlet\": 90.5}, \"max_c\": 183.7, \"alert\": false}"
         },
         {
@@ -281,10 +281,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.959,
-          "tokens_per_s": 88.0,
+          "wall_s": 0.92,
+          "tokens_per_s": 93.3,
           "eval_tokens": 79,
-          "load_s": 0.009,
+          "load_s": 0.004,
           "output": "{\"device_id\": \"RTU-6640\", \"readings_c\": {\"temp_inlet\": 40.2, \"temp_motor\": 133.5, \"temp_ambient\": 61.9, \"temp_outlet\": 48.6}, \"max_c\": 133.5, \"alert\": false}"
         },
         {
@@ -298,10 +298,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.834,
-          "tokens_per_s": 87.9,
+          "wall_s": 0.889,
+          "tokens_per_s": 81.6,
           "eval_tokens": 67,
-          "load_s": 0.006,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"PUMP-6447\", \"readings_c\": {\"temp_ambient\": 147.9, \"temp_motor\": 27.4, \"temp_outlet\": 85.8}, \"max_c\": 85.8, \"alert\": false}"
         },
         {
@@ -315,10 +315,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.821,
-          "tokens_per_s": 87.8,
+          "wall_s": 0.842,
+          "tokens_per_s": 86.2,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-9989\", \"readings_c\": {\"temp_inlet\": 26.2, \"temp_motor\": 85.0, \"temp_ambient\": 193.1}, \"max_c\": 85.0, \"alert\": false}"
         },
         {
@@ -332,10 +332,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 13.352,
-          "tokens_per_s": 84.2,
+          "wall_s": 0.883,
+          "tokens_per_s": 85.9,
           "eval_tokens": 69,
-          "load_s": 12.326,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"CNC-7865\", \"readings_c\": {\"temp_motor\": 149.7, \"temp_outlet\": 80.1, \"temp_inlet\": 143.6}, \"max_c\": 149.7, \"alert\": false}"
         },
         {
@@ -349,10 +349,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 13.989,
-          "tokens_per_s": 84.0,
+          "wall_s": 0.855,
+          "tokens_per_s": 84.9,
           "eval_tokens": 67,
-          "load_s": 12.988,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-3823\", \"readings_c\": {\"temp_inlet\": 63.8, \"temp_motor\": 63.8, \"temp_ambient\": 178.3}, \"max_c\": 63.8, \"alert\": false}"
         },
         {
@@ -366,10 +366,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 14.285,
-          "tokens_per_s": 83.7,
+          "wall_s": 0.832,
+          "tokens_per_s": 87.3,
           "eval_tokens": 67,
-          "load_s": 13.26,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-1456\", \"readings_c\": {\"temp_inlet\": 77.4, \"temp_outlet\": 83.2, \"temp_ambient\": 90.1}, \"max_c\": 90.1, \"alert\": false}"
         },
         {
@@ -383,10 +383,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 15.303,
-          "tokens_per_s": 81.8,
+          "wall_s": 0.598,
+          "tokens_per_s": 85.7,
           "eval_tokens": 44,
-          "load_s": 14.561,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"temp_motor\", \"readings_c\": {103.8: 103.8}, \"max_c\": 103.8, \"alert\": false}"
         },
         {
@@ -400,10 +400,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 14.822,
-          "tokens_per_s": 81.4,
+          "wall_s": 0.887,
+          "tokens_per_s": 87.8,
           "eval_tokens": 67,
-          "load_s": 13.789,
+          "load_s": 0.061,
           "output": "{\"device_id\": \"RTU-4665\", \"readings_c\": {\"temp_inlet\": 82.7, \"temp_outlet\": 98.2, \"temp_ambient\": 95.9}, \"max_c\": 98.2, \"alert\": false}"
         },
         {
@@ -417,10 +417,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 15.695,
-          "tokens_per_s": 85.1,
+          "wall_s": 0.548,
+          "tokens_per_s": 96.2,
           "eval_tokens": 44,
-          "load_s": 14.794,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"GW-3122\", \"readings_c\": {\"temp_inlet\": 87.3}, \"max_c\": 87.3, \"alert\": false}"
         },
         {
@@ -434,10 +434,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 15.646,
-          "tokens_per_s": 85.1,
+          "wall_s": 0.566,
+          "tokens_per_s": 95.2,
           "eval_tokens": 47,
-          "load_s": 14.718,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-3645\", \"readings_c\": {\"temp_outlet\": 127.9}, \"max_c\": 127.9, \"alert\": false}"
         },
         {
@@ -451,10 +451,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 17.071,
-          "tokens_per_s": 87.6,
+          "wall_s": 0.572,
+          "tokens_per_s": 95.2,
           "eval_tokens": 47,
-          "load_s": 16.158,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-4761\", \"readings_c\": {\"temp_inlet\": 170.6}, \"max_c\": 170.6, \"alert\": false}"
         },
         {
@@ -468,10 +468,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 14.852,
-          "tokens_per_s": 83.8,
+          "wall_s": 0.759,
+          "tokens_per_s": 96.1,
           "eval_tokens": 59,
-          "load_s": 13.949,
+          "load_s": 0.011,
           "output": "{\"device_id\": \"CNC-6300\", \"readings_c\": {\"temp_inlet\": 163.4, \"temp_outlet\": 170.4}, \"max_c\": 170.4, \"alert\": false}"
         },
         {
@@ -485,10 +485,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 15.56,
-          "tokens_per_s": 83.7,
+          "wall_s": 0.673,
+          "tokens_per_s": 96.5,
           "eval_tokens": 58,
-          "load_s": 14.647,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-9670\", \"readings_c\": {\"temp_ambient\": 121.1, \"temp_motor\": 119.8}, \"max_c\": 121.1, \"alert\": false}"
         },
         {
@@ -502,10 +502,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 15.117,
-          "tokens_per_s": 90.8,
+          "wall_s": 0.587,
+          "tokens_per_s": 95.8,
           "eval_tokens": 47,
-          "load_s": 14.213,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-7170\", \"readings_c\": {\"temp_inlet\": 175.1}, \"max_c\": 175.1, \"alert\": false}"
         },
         {
@@ -519,10 +519,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 16.405,
-          "tokens_per_s": 84.0,
+          "wall_s": 0.769,
+          "tokens_per_s": 96.6,
           "eval_tokens": 68,
-          "load_s": 15.393,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"CNC-4248\", \"readings_c\": {\"temp_inlet\": 104.9, \"temp_motor\": 62.3, \"temp_outlet\": 99.5}, \"max_c\": 104.9, \"alert\": false}"
         },
         {
@@ -536,10 +536,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 16.046,
-          "tokens_per_s": 92.5,
+          "wall_s": 0.914,
+          "tokens_per_s": 96.3,
           "eval_tokens": 79,
-          "load_s": 14.776,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"GW-2406\", \"readings_c\": {\"temp_ambient\": 25.8, \"temp_outlet\": 194.5, \"temp_inlet\": 112.1, \"temp_motor\": 79.5}, \"max_c\": 194.5, \"alert\": false}"
         }
       ]
@@ -558,9 +558,9 @@
         "readings_ok_pct": 30.0,
         "alert_ok_pct": 50.0,
         "reloads": 0,
-        "latency_median_s": 0.883,
-        "latency_p90_s": 1.205,
-        "tokens_per_s_median": 65.5,
+        "latency_median_s": 0.532,
+        "latency_p90_s": 0.593,
+        "tokens_per_s_median": 138.2,
         "correct_L1_pct": 70.0,
         "correct_L2_pct": 0.0,
         "correct_L3_pct": 0.0
@@ -577,10 +577,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 1.163,
-          "tokens_per_s": 60.9,
+          "wall_s": 0.543,
+          "tokens_per_s": 133.5,
           "eval_tokens": 65,
-          "load_s": 0.008,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"GW-3471\", \"readings_c\": {\"temp_inlet\": 62.6, \"temp_ambient\": 70.0, \"temp_motor\": 29.8}, \"max_c\": 70.0, \"alert\": false}"
         },
         {
@@ -594,10 +594,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.966,
-          "tokens_per_s": 62.4,
+          "wall_s": 0.445,
+          "tokens_per_s": 139.8,
           "eval_tokens": 55,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-3028\", \"readings_c\": {\"temp_inlet\": 90.7, \"temp_motor\": 89.3}, \"max_c\": 90.7, \"alert\": false}"
         },
         {
@@ -611,10 +611,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.498,
-          "tokens_per_s": 106.9,
+          "wall_s": 0.38,
+          "tokens_per_s": 138.3,
           "eval_tokens": 44,
-          "load_s": 0.007,
+          "load_s": 0.012,
           "output": "{\"device_id\": \"PUMP-3363\", \"readings_c\": {\"temp_motor\": 91.0}, \"max_c\": 91.0, \"alert\": true}"
         },
         {
@@ -628,8 +628,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.461,
-          "tokens_per_s": 135.3,
+          "wall_s": 0.448,
+          "tokens_per_s": 139.0,
           "eval_tokens": 55,
           "load_s": 0.009,
           "output": "{\"device_id\": \"CNC-1976\", \"readings_c\": {\"temp_ambient\": 36.5, \"temp_motor\": 44.7}, \"max_c\": 44.7, \"alert\": false}"
@@ -645,10 +645,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.463,
-          "tokens_per_s": 137.6,
+          "wall_s": 0.453,
+          "tokens_per_s": 137.1,
           "eval_tokens": 55,
-          "load_s": 0.018,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-3945\", \"readings_c\": {\"temp_motor\": 32.1, \"temp_inlet\": 60.9}, \"max_c\": 60.9, \"alert\": false}"
         },
         {
@@ -662,10 +662,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.545,
-          "tokens_per_s": 136.3,
+          "wall_s": 0.577,
+          "tokens_per_s": 134.4,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.021,
           "output": "{\"device_id\": \"PLC-9387\", \"readings_c\": {\"temp_outlet\": 69.9, \"temp_inlet\": 62.2, \"temp_ambient\": 80.7}, \"max_c\": 80.7, \"alert\": false}"
         },
         {
@@ -679,10 +679,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.773,
-          "tokens_per_s": 95.8,
+          "wall_s": 0.658,
+          "tokens_per_s": 135.2,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.065,
           "output": "{\"device_id\": \"CNC-9137\", \"readings_c\": {\"temp_inlet\": 21.5, \"temp_outlet\": 54.8, \"temp_ambient\": 34.7}, \"max_c\": 54.8, \"alert\": false}"
         },
         {
@@ -696,10 +696,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 1.005,
-          "tokens_per_s": 61.8,
+          "wall_s": 0.461,
+          "tokens_per_s": 139.1,
           "eval_tokens": 56,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-6685\", \"readings_c\": {\"temp_outlet\": 67.4, \"temp_ambient\": 39.7}, \"max_c\": 67.4, \"alert\": false}"
         },
         {
@@ -713,8 +713,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 1.164,
-          "tokens_per_s": 62.2,
+          "wall_s": 0.539,
+          "tokens_per_s": 139.3,
           "eval_tokens": 67,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-7405\", \"readings_c\": {\"temp_inlet\": 65.7, \"temp_outlet\": 79.0, \"temp_ambient\": 64.7}, \"max_c\": 79.0, \"alert\": false}"
@@ -730,10 +730,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 1.011,
-          "tokens_per_s": 61.9,
+          "wall_s": 0.473,
+          "tokens_per_s": 139.0,
           "eval_tokens": 56,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-3472\", \"readings_c\": {\"temp_outlet\": 18.5, \"temp_inlet\": 26.0}, \"max_c\": 26.0, \"alert\": false}"
         },
         {
@@ -747,10 +747,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 1.195,
-          "tokens_per_s": 61.3,
+          "wall_s": 0.568,
+          "tokens_per_s": 136.9,
           "eval_tokens": 68,
-          "load_s": 0.007,
+          "load_s": 0.016,
           "output": "{\"device_id\": \"PLC-3386\", \"readings_c\": {\"temp_ambient\": 47.2, \"temp_motor\": 78.8, \"temp_inlet\": 191.7}, \"max_c\": 191.7, \"alert\": false}"
         },
         {
@@ -764,8 +764,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.005,
-          "tokens_per_s": 61.8,
+          "wall_s": 0.478,
+          "tokens_per_s": 136.9,
           "eval_tokens": 57,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-4420\", \"readings_c\": {\"temp_inlet\": 54.3, \"temp_motor\": 137.1}, \"max_c\": 137.1, \"alert\": true}"
@@ -781,10 +781,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.255,
-          "tokens_per_s": 60.8,
+          "wall_s": 0.57,
+          "tokens_per_s": 139.4,
           "eval_tokens": 71,
-          "load_s": 0.006,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"PUMP-6109\", \"readings_c\": {\"temp_outlet\": 201.0, \"temp_inlet\": 203.7, \"temp_ambient\": 194.9}, \"max_c\": 203.7, \"alert\": false}"
         },
         {
@@ -798,10 +798,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.737,
-          "tokens_per_s": 122.1,
+          "wall_s": 0.639,
+          "tokens_per_s": 136.7,
           "eval_tokens": 80,
-          "load_s": 0.008,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"PLC-5278\", \"readings_c\": {\"temp_outlet\": 93.7, \"temp_motor\": 183.66, \"temp_ambient\": 69.6, \"temp_inlet\": 90.5}, \"max_c\": 183.7, \"alert\": true}"
         },
         {
@@ -815,10 +815,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.653,
-          "tokens_per_s": 137.0,
+          "wall_s": 0.67,
+          "tokens_per_s": 137.2,
           "eval_tokens": 79,
-          "load_s": 0.007,
+          "load_s": 0.028,
           "output": "{\"device_id\": \"RTU-6640\", \"readings_c\": {\"temp_inlet\": 40.2, \"temp_motor\": 133.5, \"temp_ambient\": 61.9, \"temp_outlet\": 48.6}, \"max_c\": 133.5, \"alert\": false}"
         },
         {
@@ -832,8 +832,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.557,
-          "tokens_per_s": 133.0,
+          "wall_s": 0.544,
+          "tokens_per_s": 136.9,
           "eval_tokens": 67,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-6447\", \"readings_c\": {\"temp_ambient\": 147.9, \"temp_motor\": 27.4, \"temp_outlet\": 85.8}, \"max_c\": 85.8, \"alert\": false}"
@@ -849,10 +849,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.763,
-          "tokens_per_s": 94.3,
+          "wall_s": 0.541,
+          "tokens_per_s": 137.8,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-9989\", \"readings_c\": {\"temp_inlet\": 26.2, \"temp_motor\": 85.0, \"temp_ambient\": 193.1}, \"max_c\": 85.0, \"alert\": false}"
         },
         {
@@ -866,10 +866,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.211,
-          "tokens_per_s": 62.2,
+          "wall_s": 0.564,
+          "tokens_per_s": 135.2,
           "eval_tokens": 69,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"CNC-7865\", \"readings_c\": {\"temp_motor\": 149.7, \"temp_outlet\": 80.1, \"temp_inlet\": 143.6}, \"max_c\": 149.7, \"alert\": false}"
         },
         {
@@ -883,10 +883,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.179,
-          "tokens_per_s": 61.5,
+          "wall_s": 0.579,
+          "tokens_per_s": 135.7,
           "eval_tokens": 67,
-          "load_s": 0.006,
+          "load_s": 0.026,
           "output": "{\"device_id\": \"RTU-3823\", \"readings_c\": {\"temp_inlet\": 63.8, \"temp_motor\": 63.8, \"temp_ambient\": 178.3}, \"max_c\": 63.8, \"alert\": false}"
         },
         {
@@ -900,10 +900,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.177,
-          "tokens_per_s": 61.4,
+          "wall_s": 0.542,
+          "tokens_per_s": 138.2,
           "eval_tokens": 67,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-1456\", \"readings_c\": {\"temp_inlet\": 77.4, \"temp_outlet\": 83.2, \"temp_ambient\": 90.1}, \"max_c\": 90.1, \"alert\": false}"
         },
         {
@@ -917,10 +917,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.814,
-          "tokens_per_s": 60.9,
+          "wall_s": 0.379,
+          "tokens_per_s": 135.9,
           "eval_tokens": 44,
-          "load_s": 0.008,
+          "load_s": 0.005,
           "output": "{\"device_id\": \"temp_motor\", \"readings_c\": {103.8: 103.8}, \"max_c\": 103.8, \"alert\": false}"
         },
         {
@@ -934,10 +934,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 1.187,
-          "tokens_per_s": 61.5,
+          "wall_s": 0.564,
+          "tokens_per_s": 135.9,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-4665\", \"readings_c\": {\"temp_inlet\": 82.7, \"temp_outlet\": 98.2, \"temp_ambient\": 95.9}, \"max_c\": 98.2, \"alert\": false}"
         },
         {
@@ -951,10 +951,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.995,
-          "tokens_per_s": 67.4,
+          "wall_s": 0.585,
+          "tokens_per_s": 147.5,
           "eval_tokens": 44,
-          "load_s": 0.006,
+          "load_s": 0.01,
           "output": "{\"device_id\": \"GW-3122\", \"readings_c\": {\"temp_inlet\": 87.3}, \"max_c\": 87.3, \"alert\": false}"
         },
         {
@@ -968,10 +968,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.384,
-          "tokens_per_s": 148.2,
+          "wall_s": 0.386,
+          "tokens_per_s": 151.7,
           "eval_tokens": 47,
-          "load_s": 0.009,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-3645\", \"readings_c\": {\"temp_outlet\": 127.9}, \"max_c\": 127.9, \"alert\": false}"
         },
         {
@@ -986,9 +986,9 @@
           "alert_ok": true,
           "correct": false,
           "wall_s": 0.521,
-          "tokens_per_s": 151.4,
+          "tokens_per_s": 153.5,
           "eval_tokens": 70,
-          "load_s": 0.008,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"RTU-4761\", \"readings_c\": {\"temp_inlet\": 170.6, \"temp_motor\": 142.0, \"temp_outlet\": 138.2}, \"max_c\": 170.6, \"alert\": true}"
         },
         {
@@ -1002,10 +1002,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.468,
-          "tokens_per_s": 152.3,
+          "wall_s": 0.446,
+          "tokens_per_s": 156.6,
           "eval_tokens": 59,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"CNC-6300\", \"readings_c\": {\"temp_inlet\": 163.4, \"temp_outlet\": 170.4}, \"max_c\": 170.4, \"alert\": false}"
         },
         {
@@ -1019,8 +1019,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.439,
-          "tokens_per_s": 154.6,
+          "wall_s": 0.433,
+          "tokens_per_s": 158.4,
           "eval_tokens": 58,
           "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-9670\", \"readings_c\": {\"temp_ambient\": 121.1, \"temp_motor\": 119.8}, \"max_c\": 121.1, \"alert\": false}"
@@ -1036,10 +1036,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.545,
-          "tokens_per_s": 98.2,
+          "wall_s": 0.446,
+          "tokens_per_s": 153.5,
           "eval_tokens": 47,
-          "load_s": 0.008,
+          "load_s": 0.024,
           "output": "{\"device_id\": \"PLC-7170\", \"readings_c\": {\"temp_inlet\": 175.1}, \"max_c\": 175.1, \"alert\": false}"
         },
         {
@@ -1053,10 +1053,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 1.15,
-          "tokens_per_s": 63.5,
+          "wall_s": 0.5,
+          "tokens_per_s": 155.5,
           "eval_tokens": 68,
-          "load_s": 0.008,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"CNC-4248\", \"readings_c\": {\"temp_inlet\": 104.9, \"temp_motor\": 62.3, \"temp_outlet\": 99.5}, \"max_c\": 104.9, \"alert\": false}"
         },
         {
@@ -1070,8 +1070,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.352,
-          "tokens_per_s": 63.2,
+          "wall_s": 0.59,
+          "tokens_per_s": 152.2,
           "eval_tokens": 79,
           "load_s": 0.006,
           "output": "{\"device_id\": \"GW-2406\", \"readings_c\": {\"temp_ambient\": 25.8, \"temp_outlet\": 194.5, \"temp_inlet\": 112.1, \"temp_motor\": 79.5}, \"max_c\": 194.5, \"alert\": false}"
@@ -1092,9 +1092,9 @@
         "readings_ok_pct": 30.0,
         "alert_ok_pct": 56.7,
         "reloads": 0,
-        "latency_median_s": 0.742,
-        "latency_p90_s": 0.947,
-        "tokens_per_s_median": 89.3,
+        "latency_median_s": 0.443,
+        "latency_p90_s": 0.576,
+        "tokens_per_s_median": 171.9,
         "correct_L1_pct": 80.0,
         "correct_L2_pct": 0.0,
         "correct_L3_pct": 0.0
@@ -1111,10 +1111,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.455,
-          "tokens_per_s": 162.5,
+          "wall_s": 0.484,
+          "tokens_per_s": 158.0,
           "eval_tokens": 65,
-          "load_s": 0.007,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"GW-3471\", \"readings_c\": {\"temp_inlet\": 62.6, \"temp_ambient\": 70.0, \"temp_motor\": 29.8}, \"max_c\": 70.0, \"alert\": false}"
         },
         {
@@ -1128,10 +1128,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.372,
-          "tokens_per_s": 171.1,
+          "wall_s": 0.438,
+          "tokens_per_s": 167.6,
           "eval_tokens": 55,
-          "load_s": 0.007,
+          "load_s": 0.045,
           "output": "{\"device_id\": \"PLC-3028\", \"readings_c\": {\"temp_inlet\": 90.7, \"temp_motor\": 89.3}, \"max_c\": 90.7, \"alert\": false}"
         },
         {
@@ -1145,10 +1145,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.394,
-          "tokens_per_s": 171.8,
+          "wall_s": 0.387,
+          "tokens_per_s": 169.7,
           "eval_tokens": 55,
-          "load_s": 0.007,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"PUMP-3363\", \"readings_c\": {\"temp_motor\": 91.0, \"temp_ambient\": 41.8}, \"max_c\": 91.0, \"alert\": true}"
         },
         {
@@ -1162,10 +1162,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.52,
-          "tokens_per_s": 94.4,
+          "wall_s": 0.317,
+          "tokens_per_s": 173.7,
           "eval_tokens": 44,
-          "load_s": 0.007,
+          "load_s": 0.012,
           "output": "{\"device_id\": \"CNC-1976\", \"readings_c\": {\"temp_motor\": 44.7}, \"max_c\": 44.7, \"alert\": false}"
         },
         {
@@ -1179,8 +1179,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.743,
-          "tokens_per_s": 84.2,
+          "wall_s": 0.403,
+          "tokens_per_s": 172.4,
           "eval_tokens": 55,
           "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-3945\", \"readings_c\": {\"temp_motor\": 32.1, \"temp_inlet\": 60.9}, \"max_c\": 60.9, \"alert\": false}"
@@ -1196,10 +1196,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.89,
-          "tokens_per_s": 83.9,
+          "wall_s": 0.453,
+          "tokens_per_s": 171.1,
           "eval_tokens": 67,
-          "load_s": 0.006,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"PLC-9387\", \"readings_c\": {\"temp_outlet\": 69.9, \"temp_inlet\": 62.2, \"temp_ambient\": 80.7}, \"max_c\": 80.7, \"alert\": true}"
         },
         {
@@ -1213,10 +1213,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 1.173,
-          "tokens_per_s": 83.7,
+          "wall_s": 0.583,
+          "tokens_per_s": 173.3,
           "eval_tokens": 91,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "```json\n{\n    \"device_id\": \"CNC-9137\",\n    \"readings_c\": {\n        \"temp_inlet\": 21.5,\n        \"temp_outlet\": 54.8,\n        \"temp_ambient\": 34.7\n    },\n    \"max_c\": 54.8,\n    \"alert\": false\n}\n```"
         },
         {
@@ -1230,10 +1230,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.766,
-          "tokens_per_s": 82.9,
+          "wall_s": 0.385,
+          "tokens_per_s": 171.7,
           "eval_tokens": 56,
-          "load_s": 0.008,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"PUMP-6685\", \"readings_c\": {\"temp_outlet\": 67.4, \"temp_ambient\": 39.7}, \"max_c\": 67.4, \"alert\": false}"
         },
         {
@@ -1247,10 +1247,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.957,
-          "tokens_per_s": 81.7,
+          "wall_s": 0.45,
+          "tokens_per_s": 172.1,
           "eval_tokens": 67,
-          "load_s": 0.01,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"PUMP-7405\", \"readings_c\": {\"temp_inlet\": 65.7, \"temp_outlet\": 79.0, \"temp_ambient\": 64.7}, \"max_c\": 79.0, \"alert\": false}"
         },
         {
@@ -1264,10 +1264,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.859,
-          "tokens_per_s": 82.7,
+          "wall_s": 0.383,
+          "tokens_per_s": 172.0,
           "eval_tokens": 56,
-          "load_s": 0.045,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-3472\", \"readings_c\": {\"temp_outlet\": 18.5, \"temp_inlet\": 26.0}, \"max_c\": 26.0, \"alert\": false}"
         },
         {
@@ -1281,10 +1281,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.943,
-          "tokens_per_s": 96.9,
+          "wall_s": 0.52,
+          "tokens_per_s": 174.5,
           "eval_tokens": 80,
-          "load_s": 0.007,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"PLC-3386\", \"readings_c\": {\"temp_ambient\": 47.2, \"temp_outlet\": 142.9, \"temp_motor\": 78.8, \"temp_inlet\": 191.7}, \"max_c\": 191.7, \"alert\": false}"
         },
         {
@@ -1298,8 +1298,8 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.456,
-          "tokens_per_s": 167.9,
+          "wall_s": 0.471,
+          "tokens_per_s": 171.1,
           "eval_tokens": 68,
           "load_s": 0.006,
           "output": "{\"device_id\": \"PLC-4420\", \"readings_c\": {\"temp_inlet\": 54.3, \"temp_ambient\": 73.6, \"temp_motor\": 137.1}, \"max_c\": 137.1, \"alert\": false}"
@@ -1315,8 +1315,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.466,
-          "tokens_per_s": 170.5,
+          "wall_s": 0.453,
+          "tokens_per_s": 168.9,
           "eval_tokens": 67,
           "load_s": 0.006,
           "output": "{\"device_id\": \"PUMP-6109\", \"readings_c\": {\"temp_outlet\": 20.0, \"temp_inlet\": 20.3, \"temp_ambient\": 19.5}, \"max_c\": 20.3, \"alert\": false}"
@@ -1332,8 +1332,8 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.379,
-          "tokens_per_s": 171.7,
+          "wall_s": 0.394,
+          "tokens_per_s": 166.6,
           "eval_tokens": 56,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-5278\", \"readings_c\": {\"temp_outlet\": 93.7, \"temp_ambient\": 69.6}, \"max_c\": 93.7, \"alert\": false}"
@@ -1349,10 +1349,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.519,
-          "tokens_per_s": 171.0,
+          "wall_s": 0.527,
+          "tokens_per_s": 173.4,
           "eval_tokens": 79,
-          "load_s": 0.01,
+          "load_s": 0.016,
           "output": "{\"device_id\": \"RTU-6640\", \"readings_c\": {\"temp_inlet\": 40.2, \"temp_motor\": 133.5, \"temp_ambient\": 61.9, \"temp_outlet\": 48.6}, \"max_c\": 133.5, \"alert\": false}"
         },
         {
@@ -1366,8 +1366,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.648,
-          "tokens_per_s": 95.0,
+          "wall_s": 0.405,
+          "tokens_per_s": 166.0,
           "eval_tokens": 55,
           "load_s": 0.006,
           "output": "{\"device_id\": \"PUMP-6447\", \"readings_c\": {\"temp_motor\": 27.4, \"temp_outlet\": 85.8}, \"max_c\": 85.8, \"alert\": false}"
@@ -1383,8 +1383,8 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.759,
-          "tokens_per_s": 82.8,
+          "wall_s": 0.38,
+          "tokens_per_s": 171.8,
           "eval_tokens": 55,
           "load_s": 0.009,
           "output": "{\"device_id\": \"RTU-9989\", \"readings_c\": {\"temp_inlet\": 26.2, \"temp_motor\": 85.0}, \"max_c\": 85.0, \"alert\": true}"
@@ -1400,10 +1400,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.919,
-          "tokens_per_s": 84.0,
+          "wall_s": 0.459,
+          "tokens_per_s": 171.5,
           "eval_tokens": 69,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-7865\", \"readings_c\": {\"temp_motor\": 149.7, \"temp_outlet\": 80.1, \"temp_inlet\": 143.6}, \"max_c\": 149.7, \"alert\": false}"
         },
         {
@@ -1417,10 +1417,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.928,
-          "tokens_per_s": 82.4,
+          "wall_s": 0.468,
+          "tokens_per_s": 168.4,
           "eval_tokens": 69,
-          "load_s": 0.006,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"RTU-3823\", \"readings_c\": {\"temp_inlet\": 178.3, \"temp_motor\": 63.8, \"temp_ambient\": 189.0}, \"max_c\": 189.0, \"alert\": false}"
         },
         {
@@ -1434,10 +1434,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.905,
-          "tokens_per_s": 82.1,
+          "wall_s": 0.45,
+          "tokens_per_s": 171.7,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-1456\", \"readings_c\": {\"temp_inlet\": 77.4, \"temp_outlet\": 92.8, \"temp_ambient\": 90.1}, \"max_c\": 92.8, \"alert\": false}"
         },
         {
@@ -1451,10 +1451,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.812,
-          "tokens_per_s": 85.0,
+          "wall_s": 0.421,
+          "tokens_per_s": 170.2,
           "eval_tokens": 61,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "```json\n{\n  \"device_id\": \"temp_motor\",\n  \"readings_c\": {\n    \"temp_motor\": 103.8\n  },\n  \"max_c\": 103.8,\n  \"alert\": false\n}\n```"
         },
         {
@@ -1468,10 +1468,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.878,
-          "tokens_per_s": 84.2,
+          "wall_s": 0.494,
+          "tokens_per_s": 168.6,
           "eval_tokens": 66,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "```json\n{\n  \"device_id\": \"PLC-4744\",\n  \"readings_c\": {\n    \"temp_inlet\": 82.7\n  },\n  \"max_c\": 163.6,\n  \"alert\": false\n}\n```"
         },
         {
@@ -1485,10 +1485,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.806,
-          "tokens_per_s": 89.5,
+          "wall_s": 0.537,
+          "tokens_per_s": 178.6,
           "eval_tokens": 44,
-          "load_s": 0.006,
+          "load_s": 0.011,
           "output": "{\"device_id\": \"GW-7844\", \"readings_c\": {\"temp_inlet\": 95.4}, \"max_c\": 95.4, \"alert\": false}"
         },
         {
@@ -1502,10 +1502,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.606,
-          "tokens_per_s": 201.6,
+          "wall_s": 0.638,
+          "tokens_per_s": 187.8,
           "eval_tokens": 107,
-          "load_s": 0.008,
+          "load_s": 0.007,
           "output": "```json\n{\n  \"device_id\": \"PLC-3645\",\n  \"readings_c\": {\n    \"temp_outlet\": 127.9,\n    \"temp_motor\": 188.6,\n    \"temp_ambient\": 84.9,\n    \"temp_inlet\": 199.6\n  },\n  \"max_c\": 199.6,\n  \"alert\": false\n}\n```"
         },
         {
@@ -1519,10 +1519,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.624,
-          "tokens_per_s": 201.8,
+          "wall_s": 0.612,
+          "tokens_per_s": 196.0,
           "eval_tokens": 108,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "```json\n{\n  \"device_id\": \"RTU-4761\",\n  \"readings_c\": {\n    \"temp_inlet\": 170.6,\n    \"temp_ambient\": 150.1,\n    \"temp_motor\": 142.0,\n    \"temp_outlet\": 138.2\n  },\n  \"max_c\": 170.6,\n  \"alert\": false\n}\n```"
         },
         {
@@ -1536,10 +1536,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.362,
-          "tokens_per_s": 204.8,
+          "wall_s": 0.357,
+          "tokens_per_s": 203.7,
           "eval_tokens": 59,
-          "load_s": 0.008,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"CNC-6300\", \"readings_c\": {\"temp_inlet\": 163.4, \"temp_outlet\": 170.4}, \"max_c\": 170.4, \"alert\": false}"
         },
         {
@@ -1553,10 +1553,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.527,
-          "tokens_per_s": 201.6,
+          "wall_s": 0.54,
+          "tokens_per_s": 204.8,
           "eval_tokens": 94,
-          "load_s": 0.01,
+          "load_s": 0.009,
           "output": "```json\n{\n  \"device_id\": \"PLC-9670\",\n  \"readings_c\": {\n    \"temp_ambient\": 160.5,\n    \"temp_outlet\": 121.1,\n    \"temp_motor\": 119.8\n  },\n  \"max_c\": 160.5,\n  \"alert\": false\n}\n```"
         },
         {
@@ -1570,8 +1570,8 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.625,
-          "tokens_per_s": 89.2,
+          "wall_s": 0.299,
+          "tokens_per_s": 198.5,
           "eval_tokens": 45,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-7267\", \"readings_c\": {\"temp_inlet\": 91.8}, \"max_c\": 91.8, \"alert\": false}"
@@ -1587,10 +1587,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.883,
-          "tokens_per_s": 88.0,
+          "wall_s": 0.441,
+          "tokens_per_s": 182.6,
           "eval_tokens": 69,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-4248\", \"readings_c\": {\"temp_inlet\": 104.9, \"temp_motor\": 62.3, \"temp_ambient\": 184.5}, \"max_c\": 184.5, \"alert\": false}"
         },
         {
@@ -1604,10 +1604,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.988,
-          "tokens_per_s": 88.4,
+          "wall_s": 0.502,
+          "tokens_per_s": 188.9,
           "eval_tokens": 79,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"GW-2406\", \"readings_c\": {\"temp_ambient\": 97.7, \"temp_outlet\": 194.5, \"temp_inlet\": 112.1, \"temp_motor\": 79.5}, \"max_c\": 194.5, \"alert\": false}"
         }
       ]
@@ -1626,9 +1626,9 @@
         "readings_ok_pct": 33.3,
         "alert_ok_pct": 63.3,
         "reloads": 0,
-        "latency_median_s": 0.718,
-        "latency_p90_s": 0.996,
-        "tokens_per_s_median": 92.0,
+        "latency_median_s": 0.451,
+        "latency_p90_s": 0.529,
+        "tokens_per_s_median": 172.7,
         "correct_L1_pct": 60.0,
         "correct_L2_pct": 0.0,
         "correct_L3_pct": 0.0
@@ -1645,10 +1645,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.894,
-          "tokens_per_s": 84.5,
+          "wall_s": 0.445,
+          "tokens_per_s": 167.0,
           "eval_tokens": 65,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"GW-3471\", \"readings_c\": {\"temp_inlet\": 62.6, \"temp_ambient\": 70.0, \"temp_motor\": 29.8}, \"max_c\": 70.0, \"alert\": false}"
         },
         {
@@ -1662,8 +1662,8 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.725,
-          "tokens_per_s": 86.9,
+          "wall_s": 0.37,
+          "tokens_per_s": 173.9,
           "eval_tokens": 55,
           "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-3028\", \"readings_c\": {\"temp_inlet\": 90.7, \"temp_motor\": 89.3}, \"max_c\": 90.7, \"alert\": false}"
@@ -1679,8 +1679,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.719,
-          "tokens_per_s": 87.2,
+          "wall_s": 0.368,
+          "tokens_per_s": 177.9,
           "eval_tokens": 55,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-3363\", \"readings_c\": {\"temp_ambient\": 41.8, \"temp_motor\": 91.0}, \"max_c\": 91.0, \"alert\": true}"
@@ -1696,10 +1696,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.726,
-          "tokens_per_s": 88.0,
+          "wall_s": 0.383,
+          "tokens_per_s": 176.1,
           "eval_tokens": 55,
-          "load_s": 0.006,
+          "load_s": 0.021,
           "output": "{\"device_id\": \"CNC-1976\", \"readings_c\": {\"temp_ambient\": 36.5, \"temp_motor\": 44.7}, \"max_c\": 44.7, \"alert\": false}"
         },
         {
@@ -1713,8 +1713,8 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.7,
-          "tokens_per_s": 89.7,
+          "wall_s": 0.425,
+          "tokens_per_s": 169.7,
           "eval_tokens": 55,
           "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-3945\", \"readings_c\": {\"temp_motor\": 32.1, \"temp_inlet\": 60.9}, \"max_c\": 60.9, \"alert\": true}"
@@ -1730,10 +1730,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.472,
-          "tokens_per_s": 170.7,
+          "wall_s": 0.63,
+          "tokens_per_s": 174.6,
           "eval_tokens": 67,
-          "load_s": 0.009,
+          "load_s": 0.11,
           "output": "{\"device_id\": \"PLC-9387\", \"readings_c\": {\"temp_outlet\": 69.9, \"temp_inlet\": 62.2, \"temp_ambient\": 80.7}, \"max_c\": 80.7, \"alert\": true}"
         },
         {
@@ -1747,10 +1747,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.448,
-          "tokens_per_s": 169.7,
+          "wall_s": 0.444,
+          "tokens_per_s": 172.8,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-9137\", \"readings_c\": {\"temp_inlet\": 21.5, \"temp_outlet\": 54.8, \"temp_ambient\": 34.7}, \"max_c\": 54.8, \"alert\": true}"
         },
         {
@@ -1764,8 +1764,8 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.387,
-          "tokens_per_s": 168.4,
+          "wall_s": 0.372,
+          "tokens_per_s": 176.8,
           "eval_tokens": 56,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-6685\", \"readings_c\": {\"temp_outlet\": 67.4, \"temp_ambient\": 39.7}, \"max_c\": 67.4, \"alert\": false}"
@@ -1781,10 +1781,10 @@
           "max_ok": true,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.467,
-          "tokens_per_s": 170.7,
+          "wall_s": 0.447,
+          "tokens_per_s": 171.7,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PUMP-7405\", \"readings_c\": {\"temp_inlet\": 65.7, \"temp_outlet\": 79.0, \"temp_ambient\": 64.7}, \"max_c\": 79.0, \"alert\": true}"
         },
         {
@@ -1798,10 +1798,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 0.444,
-          "tokens_per_s": 142.9,
+          "wall_s": 0.384,
+          "tokens_per_s": 176.7,
           "eval_tokens": 56,
-          "load_s": 0.008,
+          "load_s": 0.015,
           "output": "{\"device_id\": \"RTU-3472\", \"readings_c\": {\"temp_outlet\": 18.5, \"temp_inlet\": 26.0}, \"max_c\": 26.0, \"alert\": false}"
         },
         {
@@ -1815,10 +1815,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.005,
-          "tokens_per_s": 87.1,
+          "wall_s": 0.537,
+          "tokens_per_s": 170.6,
           "eval_tokens": 80,
-          "load_s": 0.008,
+          "load_s": 0.018,
           "output": "{\"device_id\": \"PLC-3386\", \"readings_c\": {\"temp_ambient\": 47.2, \"temp_outlet\": 142.9, \"temp_motor\": 78.8, \"temp_inlet\": 191.7}, \"max_c\": 191.7, \"alert\": true}"
         },
         {
@@ -1832,10 +1832,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.031,
-          "tokens_per_s": 85.9,
+          "wall_s": 0.523,
+          "tokens_per_s": 171.7,
           "eval_tokens": 80,
-          "load_s": 0.005,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-4420\", \"readings_c\": {\"temp_outlet\": 132.4, \"temp_ambient\": 73.6, \"temp_inlet\": 54.3, \"temp_motor\": 137.1}, \"max_c\": 137.1, \"alert\": true}"
         },
         {
@@ -1849,8 +1849,8 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.903,
-          "tokens_per_s": 87.6,
+          "wall_s": 0.475,
+          "tokens_per_s": 171.4,
           "eval_tokens": 71,
           "load_s": 0.008,
           "output": "{\"device_id\": \"PUMP-6109\", \"readings_c\": {\"temp_outlet\": 201.0, \"temp_inlet\": 203.7, \"temp_ambient\": 194.9}, \"max_c\": 203.7, \"alert\": true}"
@@ -1866,10 +1866,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.891,
-          "tokens_per_s": 86.4,
+          "wall_s": 0.544,
+          "tokens_per_s": 164.4,
           "eval_tokens": 68,
-          "load_s": 0.006,
+          "load_s": 0.036,
           "output": "{\"device_id\": \"PLC-5278\", \"readings_c\": {\"temp_outlet\": 93.7, \"temp_motor\": 183.7, \"temp_ambient\": 69.6}, \"max_c\": 183.7, \"alert\": true}"
         },
         {
@@ -1883,10 +1883,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 1.002,
-          "tokens_per_s": 86.1,
+          "wall_s": 0.556,
+          "tokens_per_s": 169.5,
           "eval_tokens": 79,
-          "load_s": 0.007,
+          "load_s": 0.027,
           "output": "{\"device_id\": \"RTU-6640\", \"readings_c\": {\"temp_inlet\": 40.2, \"temp_motor\": 133.5, \"temp_ambient\": 61.9, \"temp_outlet\": 48.6}, \"max_c\": 133.5, \"alert\": true}"
         },
         {
@@ -1900,10 +1900,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.865,
-          "tokens_per_s": 86.1,
+          "wall_s": 0.483,
+          "tokens_per_s": 172.4,
           "eval_tokens": 67,
-          "load_s": 0.006,
+          "load_s": 0.02,
           "output": "{\"device_id\": \"PUMP-6447\", \"readings_c\": {\"temp_ambient\": 147.9, \"temp_motor\": 27.4, \"temp_outlet\": 85.8}, \"max_c\": 85.8, \"alert\": false}"
         },
         {
@@ -1917,10 +1917,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.748,
-          "tokens_per_s": 85.6,
+          "wall_s": 0.379,
+          "tokens_per_s": 171.1,
           "eval_tokens": 55,
-          "load_s": 0.008,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"RTU-9989\", \"readings_c\": {\"temp_inlet\": 26.2, \"temp_motor\": 85.0}, \"max_c\": 85.0, \"alert\": true}"
         },
         {
@@ -1934,10 +1934,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.658,
-          "tokens_per_s": 120.7,
+          "wall_s": 0.468,
+          "tokens_per_s": 169.6,
           "eval_tokens": 69,
-          "load_s": 0.009,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-7865\", \"readings_c\": {\"temp_motor\": 149.7, \"temp_outlet\": 80.1, \"temp_inlet\": 143.6}, \"max_c\": 149.7, \"alert\": true}"
         },
         {
@@ -1951,10 +1951,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.384,
-          "tokens_per_s": 170.0,
+          "wall_s": 0.421,
+          "tokens_per_s": 168.9,
           "eval_tokens": 56,
-          "load_s": 0.006,
+          "load_s": 0.011,
           "output": "{\"device_id\": \"RTU-3823\", \"readings_c\": {\"temp_inlet\": 178.3, \"temp_motor\": 63.8}, \"max_c\": 63.8, \"alert\": false}"
         },
         {
@@ -1968,10 +1968,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.466,
-          "tokens_per_s": 171.8,
+          "wall_s": 0.449,
+          "tokens_per_s": 172.5,
           "eval_tokens": 67,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-1456\", \"readings_c\": {\"temp_inlet\": 77.4, \"temp_outlet\": 92.8, \"temp_ambient\": 90.1}, \"max_c\": 92.8, \"alert\": true}"
         },
         {
@@ -1985,10 +1985,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.451,
-          "tokens_per_s": 171.9,
+          "wall_s": 0.474,
+          "tokens_per_s": 165.9,
           "eval_tokens": 68,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-7826\", \"readings_c\": {\"temp_motor\": 103.8, \"temp_ambient\": 90.7, \"temp_outlet\": 55.5}, \"max_c\": 103.8, \"alert\": true}"
         },
         {
@@ -2002,8 +2002,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.517,
-          "tokens_per_s": 172.8,
+          "wall_s": 0.55,
+          "tokens_per_s": 169.1,
           "eval_tokens": 79,
           "load_s": 0.006,
           "output": "{\"device_id\": \"PLC-4744\", \"readings_c\": {\"temp_inlet\": 82.7, \"temp_outlet\": 98.2, \"temp_ambient\": 95.9, \"temp_motor\": 163.6}, \"max_c\": 163.6, \"alert\": true}"
@@ -2019,8 +2019,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.758,
-          "tokens_per_s": 89.9,
+          "wall_s": 0.552,
+          "tokens_per_s": 176.8,
           "eval_tokens": 44,
           "load_s": 0.007,
           "output": "{\"device_id\": \"GW-7844\", \"readings_c\": {\"temp_inlet\": 95.4}, \"max_c\": 95.4, \"alert\": false}"
@@ -2036,8 +2036,8 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.983,
-          "tokens_per_s": 91.5,
+          "wall_s": 0.51,
+          "tokens_per_s": 191.1,
           "eval_tokens": 81,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-3645\", \"readings_c\": {\"temp_outlet\": 127.9, \"temp_motor\": 188.6, \"temp_ambient\": 84.9, \"temp_inlet\": 199.6}, \"max_c\": 199.6, \"alert\": true}"
@@ -2053,10 +2053,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 1.002,
-          "tokens_per_s": 91.2,
+          "wall_s": 0.5,
+          "tokens_per_s": 199.8,
           "eval_tokens": 82,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-4761\", \"readings_c\": {\"temp_inlet\": 170.6, \"temp_ambient\": 150.1, \"temp_motor\": 142.0, \"temp_outlet\": 138.2}, \"max_c\": 170.6, \"alert\": true}"
         },
         {
@@ -2070,10 +2070,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.853,
-          "tokens_per_s": 92.6,
+          "wall_s": 0.413,
+          "tokens_per_s": 202.2,
           "eval_tokens": 69,
-          "load_s": 0.007,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"CNC-1682\", \"readings_c\": {\"temp_inlet\": 83.0, \"temp_ambient\": 22.5, \"temp_outlet\": 170.4}, \"max_c\": 170.4, \"alert\": true}"
         },
         {
@@ -2087,10 +2087,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.857,
-          "tokens_per_s": 92.8,
+          "wall_s": 0.41,
+          "tokens_per_s": 207.2,
           "eval_tokens": 70,
-          "load_s": 0.008,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-9670\", \"readings_c\": {\"temp_ambient\": 160.5, \"temp_outlet\": 121.1, \"temp_motor\": 119.8}, \"max_c\": 160.5, \"alert\": true}"
         },
         {
@@ -2104,8 +2104,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 0.973,
-          "tokens_per_s": 92.8,
+          "wall_s": 0.515,
+          "tokens_per_s": 193.9,
           "eval_tokens": 81,
           "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-7267\", \"readings_c\": {\"temp_inlet\": 91.8, \"temp_outlet\": 146.7, \"temp_inlet\": 175.1, \"temp_motor\": 151.7}, \"max_c\": 175.1, \"alert\": true}"
@@ -2121,8 +2121,8 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.572,
-          "tokens_per_s": 144.9,
+          "wall_s": 0.407,
+          "tokens_per_s": 195.2,
           "eval_tokens": 67,
           "load_s": 0.006,
           "output": "{\"device_id\": \"CNC-4248\", \"readings_c\": {\"temp_inlet\": 104.9, \"temp_outlet\": 99.5, \"temp_motor\": 62.3}, \"max_c\": 99.5, \"alert\": false}"
@@ -2138,10 +2138,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 0.455,
-          "tokens_per_s": 203.5,
+          "wall_s": 0.478,
+          "tokens_per_s": 198.1,
           "eval_tokens": 79,
-          "load_s": 0.007,
+          "load_s": 0.003,
           "output": "{\"device_id\": \"GW-2406\", \"readings_c\": {\"temp_ambient\": 97.7, \"temp_outlet\": 194.5, \"temp_inlet\": 112.1, \"temp_motor\": 79.5}, \"max_c\": 194.5, \"alert\": true}"
         }
       ]
@@ -2160,9 +2160,9 @@
         "readings_ok_pct": 0.0,
         "alert_ok_pct": 0.0,
         "reloads": 0,
-        "latency_median_s": 2.737,
-        "latency_p90_s": 3.245,
-        "tokens_per_s_median": 113.0,
+        "latency_median_s": 1.589,
+        "latency_p90_s": 1.633,
+        "tokens_per_s_median": 196.4,
         "correct_L1_pct": 0.0,
         "correct_L2_pct": 0.0,
         "correct_L3_pct": 0.0
@@ -2179,10 +2179,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.698,
-          "tokens_per_s": 188.3,
+          "wall_s": 1.363,
+          "tokens_per_s": 228.9,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.003,
           "output": "```json object, \"max_c\": number, \"readings_c\": { <sensor_name>: number}, \"max_c\": number, \"limit_C\": number, \"limit_C\" for: number, \"limit_C\", \"limit_C\" for: number, \"limit_C\" for: number, \"limit_C\" for: number, \"limit_C\" for: number, \"limit_C\" for:\n```\n\n```json object, \"max_c\": number, \"readings_c\": { <sensor_name>: number, \"readings_c\": { <>number, \"readings_c\": { > number, 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', 'number', '"
         },
         {
@@ -2196,10 +2196,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.699,
-          "tokens_per_s": 114.4,
+          "wall_s": 1.366,
+          "tokens_per_s": 231.5,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.003,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n```\n\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2213,10 +2213,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.22,
-          "tokens_per_s": 96.1,
+          "wall_s": 1.371,
+          "tokens_per_s": 227.5,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.004,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n```\n\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2230,10 +2230,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.787,
-          "tokens_per_s": 111.6,
+          "wall_s": 1.616,
+          "tokens_per_s": 194.3,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.003,
           "output": "```json\n{object}\n{object}\n{object}\n{object}\n```\n```\n{\"max_c\": \"C_F\", \"C_F\", \"C_F\"}\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2247,8 +2247,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.6,
-          "tokens_per_s": 196.1,
+          "wall_s": 1.621,
+          "tokens_per_s": 194.3,
           "eval_tokens": 300,
           "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n```\n```\n{\"\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
@@ -2264,10 +2264,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.268,
-          "tokens_per_s": 93.9,
+          "wall_s": 1.716,
+          "tokens_per_s": 183.3,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"max_c\" value, \"max_c\" value, \"max_c\" value}\n{\"readings_c\": \"readings_c\" (C) {<>3279: temp_inlet reads 62.2 C; max_c: 80.7 C}, \"max_c\" is the largest value in readings_c for all other devices, and if we are strictly limited by the stated limit, otherwise false\n}\n{\"readings_c\": \"readings_c\" (C) {<>3279: temp_inlet reads 62.2 C; max_c: 80.7 C}, \"max_c\" is the largest value in readings_c for all other devices and if we are strictly limited by the stated limit, otherwise false\n}\n{\"readings_c\": \"readings_c\" (C) {<>3279: temp_inlet Reads 62.2 C; max_c: 80.7 C}, \"max_c\" is the largest value in readings_c for all other devices and if we are strictly limited by the stated limit, otherwise false\n}\n{\"readings_c\": \"readings_c\" (C) {<>3279: temp_inlet Reads 62.2 C; max_c: 80.7 C}, \"max_c\" is the largest value in readings_c"
         },
         {
@@ -2281,10 +2281,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.998,
-          "tokens_per_s": 104.4,
+          "wall_s": 1.643,
+          "tokens_per_s": 194.5,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"CANC-9137\", \"temp_inlet\": \"21548\", \"temp_outlet\": \"548\", \"temp_ambient\": \"347\"}\n{\n{\"CANC-9137\", \"temp_inlet\": \"21548\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"CANC-9137\", \"C"
         },
         {
@@ -2298,10 +2298,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.625,
-          "tokens_per_s": 194.5,
+          "wall_s": 1.589,
+          "tokens_per_s": 197.2,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n```\n\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2315,10 +2315,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.032,
-          "tokens_per_s": 100.9,
+          "wall_s": 1.599,
+          "tokens_per_s": 194.7,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\":"
         },
         {
@@ -2332,10 +2332,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.137,
-          "tokens_per_s": 99.9,
+          "wall_s": 1.606,
+          "tokens_per_s": 196.5,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2349,8 +2349,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.688,
-          "tokens_per_s": 185.6,
+          "wall_s": 1.604,
+          "tokens_per_s": 194.1,
           "eval_tokens": 300,
           "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"Celsius temperature reading\", \"Celsius_Reading_C_F\"\n}\n{\n{\"max_c\": \"Celsius_Reading_C_F\"}\n{\"max_c\": \"Celsius_Reading_C_F\"}\n{\"max_c\": \"Celsius_Reading_C_F\"}\n{\"max_c\": \"Celsius_Reading_C_F\"}\n{\"max_c\": \"Celsius_Reading_C_F\"}\n```\n\n**\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-"
@@ -2366,10 +2366,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.159,
-          "tokens_per_s": 97.8,
+          "wall_s": 1.64,
+          "tokens_per_s": 190.3,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number"
         },
         {
@@ -2383,10 +2383,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.289,
-          "tokens_per_s": 94.6,
+          "wall_s": 1.613,
+          "tokens_per_s": 193.9,
           "eval_tokens": 300,
-          "load_s": 0.008,
+          "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\":"
         },
         {
@@ -2400,8 +2400,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.033,
-          "tokens_per_s": 102.7,
+          "wall_s": 1.637,
+          "tokens_per_s": 194.2,
           "eval_tokens": 300,
           "load_s": 0.008,
           "output": "```json object\n{\"max_c\": \"max_c\" value, \"max_c\" > \"limit_C\", \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max"
@@ -2417,10 +2417,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.637,
-          "tokens_per_s": 191.7,
+          "wall_s": 1.608,
+          "tokens_per_s": 194.9,
           "eval_tokens": 300,
-          "load_s": 0.008,
+          "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n```\n\n```json object\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```\n{\"max_c\": \"number\", \"max_c\": \"number\"}\n```\n```"
         },
         {
@@ -2434,10 +2434,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.978,
-          "tokens_per_s": 103.3,
+          "wall_s": 1.587,
+          "tokens_per_s": 197.7,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.007,
           "output": "```json\n{object}\n{object}\n{object}\n{object}\n```\n```\n{\"object}\n{object}\n{object}\n```\n```\n{\"object}\n{object}\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2451,8 +2451,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.0,
-          "tokens_per_s": 103.4,
+          "wall_s": 1.606,
+          "tokens_per_s": 195.7,
           "eval_tokens": 300,
           "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\""
@@ -2468,8 +2468,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.593,
-          "tokens_per_s": 196.5,
+          "wall_s": 1.582,
+          "tokens_per_s": 197.8,
           "eval_tokens": 300,
           "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\"\n{\""
@@ -2485,8 +2485,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.949,
-          "tokens_per_s": 104.2,
+          "wall_s": 1.621,
+          "tokens_per_s": 196.3,
           "eval_tokens": 300,
           "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\n{\"max_c\": \"number\", \"readings_c\": \"number\"}\n{\"\n{\"\n{\"\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
@@ -2502,10 +2502,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.251,
-          "tokens_per_s": 95.4,
+          "wall_s": 1.621,
+          "tokens_per_s": 193.4,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "```json object\n{\"max_c\": \"CANC-1456\", \"temp_inlet\": \"75.4\", \"CANC-145\", \"TEMP-CAN-145\"}\n{\n{\"max_c\": \"CANC-145\", \"CANC-145\", \"CANC-145\", \"CANC-145\"}\n```\n\n```\n{\"max_c\": \"CANC-145\", \"CANC-145\", \"CANC-145\", \"CANC-145\"}\n```\n\n```\n{\"max_c\": \"CANC-145\", \"CANC-145\", \"CANC-145\", \"CANC-145\"}\n```\n\n```\n{\"max_c\": \"CANC-145\", \"CANC-145\", \"CANC-145\", \"CANC-145\"}\n```\n\n```\n{\"max_c\": \"CANC-145\", \"CANC-145\", \"CANC-145\", \"CANC-145\"}\n```\n\n```\n{\"max_c\": \"CANC-145\", \"CANC-145\", \"CANC-145\", \"CANC-145\"}\n```\n\n```\n{\"max_c\": \"C"
         },
         {
@@ -2519,8 +2519,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.742,
-          "tokens_per_s": 183.6,
+          "wall_s": 1.591,
+          "tokens_per_s": 196.4,
           "eval_tokens": 300,
           "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"max_c\" = \"max_c\" if \"max_c\" > \"limit_C\" or \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"limit_C\" > \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max_c\" = \"max"
@@ -2536,10 +2536,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.623,
-          "tokens_per_s": 117.0,
+          "wall_s": 1.629,
+          "tokens_per_s": 191.5,
           "eval_tokens": 300,
-          "load_s": 0.005,
+          "load_s": 0.008,
           "output": "```json object\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"temp_inlet\": \"temp_inlet\", \"readings_c\": \"readings_c\"\n}\n{\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"temp_165\": \"temp_165\", \"temp_247\": \"temp_247\"}\n```\n\n```json object\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"temp_165\": \"temp_165\", \"temp_247\": \"temp_247\"}\n```\n{\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"temp_165\": \"temp_165\", \"temp_247\": \"temp_247\"}\n```\n{\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"temp_165\": \"temp_165\", \"max_c\": \"max_c\", \"min_c\": \"min_c\"}\n```\n{\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"max_c\": \"max_c\", \"m_max_c\": \"m_max_c\", \"m_min_c\": \"m_m_in_165\": \"m_m_in_24"
         },
         {
@@ -2553,8 +2553,8 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.109,
-          "tokens_per_s": 167.9,
+          "wall_s": 1.579,
+          "tokens_per_s": 227.6,
           "eval_tokens": 300,
           "load_s": 0.006,
           "output": "```json object\n{\"max_c\": \"max_c\" is the largest value in readings_c for the named device, in degrees Celsius.\n- max_c is the largest value in readings_c for the named device, in degrees Celsius.\n- alert is true if max_c is strictly greater than the stated limit, otherwise false.\n- last week 1852.4 F; temp_inlet on 90.2 F; (max) C; (temp_1852).3 F; (max) C; (temp_1852)3 F; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max) C; (max"
@@ -2570,10 +2570,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.718,
-          "tokens_per_s": 182.7,
+          "wall_s": 1.378,
+          "tokens_per_s": 230.6,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.004,
           "output": "```json object\n{\"max_c\": \"max_c\" = \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max"
         },
         {
@@ -2587,10 +2587,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.115,
-          "tokens_per_s": 149.4,
+          "wall_s": 1.389,
+          "tokens_per_s": 229.2,
           "eval_tokens": 300,
-          "load_s": 0.009,
+          "load_s": 0.007,
           "output": "```json object\n{\"max_c\": \"max_c\" = \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max_c\" > \"max"
         },
         {
@@ -2604,10 +2604,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.451,
-          "tokens_per_s": 216.8,
+          "wall_s": 1.376,
+          "tokens_per_s": 229.0,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.004,
           "output": "```json object\n{\"max_c\": \"C\" + \"F\", \"NINIGING\"}\n{ \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\", \"NINIGING\"}\n{\" \"C\" + \"F\","
         },
         {
@@ -2621,10 +2621,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 3.065,
-          "tokens_per_s": 101.3,
+          "wall_s": 1.355,
+          "tokens_per_s": 231.1,
           "eval_tokens": 300,
-          "load_s": 0.007,
+          "load_s": 0.008,
           "output": "```json object\n{\"max_c\": \"C_F\", \"C_M\", \"C_NM\"}\n{\n{\"max_c\": \"C_NM\", \"C_M\", \"C_NM\"}\n{\"max_c\": \"C_M\", \"C_NM\"}\n{\"max_c\": \"C_NM\"}\n```\n\n```json object\n{\"max_c\": \"C_M\", \"C_NM\"}\n```\n```\n{\"max_c\": \"C_NM\"}\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```\n```"
         },
         {
@@ -2638,10 +2638,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.459,
-          "tokens_per_s": 128.6,
+          "wall_s": 1.393,
+          "tokens_per_s": 226.4,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "```json object\n{\"max_c\": \"max_c\", \"min_c\": \"min_c\", \"temp_c\": \"temp_c\", \"temp_out\": \"temp_inlet_145170\", \"temp_m\": \"temp_m\"}\n```\n- **Rules:**\n- **Readings** for **Celsius**: 93.7 C= (F - 32) * 5 / 9 and round to 1 decimal place.\n- **max_c** is the largest value in **readings_c** for **C = F + 32**.\n- **all** **s** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m** **m**"
         },
         {
@@ -2655,10 +2655,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 1.363,
-          "tokens_per_s": 230.9,
+          "wall_s": 1.351,
+          "tokens_per_s": 231.8,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.005,
           "output": "```json object\n{\"max_c\": \"C_F\", \"temp_inlet\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\"}\n{\n{\"max_c\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\": \"C_F\", \"C_F\":"
         },
         {
@@ -2672,10 +2672,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 2.822,
-          "tokens_per_s": 109.1,
+          "wall_s": 1.387,
+          "tokens_per_s": 229.4,
           "eval_tokens": 300,
-          "load_s": 0.006,
+          "load_s": 0.008,
           "output": "```json\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n```\n\n```json\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}\n{object}"
         }
       ]
@@ -2683,8 +2683,8 @@
     {
       "model": "qwen3.5:4b",
       "file_size_gb": 3.1,
-      "loaded_size_gb": null,
-      "loaded_vram_gb": null,
+      "loaded_size_gb": 2.88,
+      "loaded_vram_gb": 2.88,
       "summary": {
         "n": 30,
         "errors": 0,
@@ -2693,10 +2693,10 @@
         "correct_pct": 56.7,
         "readings_ok_pct": 56.7,
         "alert_ok_pct": 80.0,
-        "reloads": 30,
-        "latency_median_s": 1.667,
-        "latency_p90_s": 1.875,
-        "tokens_per_s_median": 54.6,
+        "reloads": 0,
+        "latency_median_s": 1.327,
+        "latency_p90_s": 1.547,
+        "tokens_per_s_median": 56.3,
         "correct_L1_pct": 80.0,
         "correct_L2_pct": 50.0,
         "correct_L3_pct": 40.0
@@ -2713,10 +2713,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 13.899,
-          "tokens_per_s": 54.6,
+          "wall_s": 1.293,
+          "tokens_per_s": 56.0,
           "eval_tokens": 65,
-          "load_s": 12.35,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"GW-3471\", \"readings_c\": {\"temp_inlet\": 62.6, \"temp_ambient\": 70.0, \"temp_motor\": 29.8}, \"max_c\": 70.0, \"alert\": false}"
         },
         {
@@ -2730,10 +2730,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.72,
-          "tokens_per_s": 54.4,
+          "wall_s": 1.101,
+          "tokens_per_s": 56.5,
           "eval_tokens": 55,
-          "load_s": 14.273,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"PLC-3028\", \"readings_c\": {\"temp_inlet\": 90.7, \"temp_motor\": 89.3}, \"max_c\": 90.7, \"alert\": true}"
         },
         {
@@ -2747,10 +2747,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.723,
-          "tokens_per_s": 55.3,
+          "wall_s": 1.115,
+          "tokens_per_s": 56.8,
           "eval_tokens": 55,
-          "load_s": 14.297,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PUMP-3363\", \"readings_c\": {\"temp_ambient\": 41.8, \"temp_motor\": 91.0}, \"max_c\": 91.0, \"alert\": true}"
         },
         {
@@ -2764,10 +2764,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 17.018,
-          "tokens_per_s": 52.8,
+          "wall_s": 1.097,
+          "tokens_per_s": 56.8,
           "eval_tokens": 55,
-          "load_s": 15.554,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-1976\", \"readings_c\": {\"temp_ambient\": 36.5, \"temp_motor\": 44.7}, \"max_c\": 44.7, \"alert\": false}"
         },
         {
@@ -2781,10 +2781,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.473,
-          "tokens_per_s": 55.4,
+          "wall_s": 1.115,
+          "tokens_per_s": 56.7,
           "eval_tokens": 55,
-          "load_s": 14.145,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-3945\", \"readings_c\": {\"temp_motor\": 32.1, \"temp_inlet\": 60.9}, \"max_c\": 60.9, \"alert\": false}"
         },
         {
@@ -2798,10 +2798,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 17.384,
-          "tokens_per_s": 53.8,
+          "wall_s": 1.323,
+          "tokens_per_s": 56.3,
           "eval_tokens": 67,
-          "load_s": 15.676,
+          "load_s": 0.013,
           "output": "{\"device_id\": \"PLC-9387\", \"readings_c\": {\"temp_outlet\": 69.9, \"temp_inlet\": 62.2, \"temp_ambient\": 80.7}, \"max_c\": 80.7, \"alert\": true}"
         },
         {
@@ -2815,10 +2815,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 19.956,
-          "tokens_per_s": 53.5,
+          "wall_s": 1.337,
+          "tokens_per_s": 56.3,
           "eval_tokens": 67,
-          "load_s": 18.265,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"CNC-9137\", \"readings_c\": {\"temp_inlet\": 21.5, \"temp_outlet\": 54.8, \"temp_ambient\": 34.7}, \"max_c\": 54.8, \"alert\": false}"
         },
         {
@@ -2832,10 +2832,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 15.097,
-          "tokens_per_s": 55.2,
+          "wall_s": 1.148,
+          "tokens_per_s": 56.5,
           "eval_tokens": 58,
-          "load_s": 13.616,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PUMP-6685\", \"readings_c\": {\"temp_outlet\": 156.2, \"temp_ambient\": 43.6}, \"max_c\": 156.2, \"alert\": true}"
         },
         {
@@ -2849,10 +2849,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 21.487,
-          "tokens_per_s": 53.1,
+          "wall_s": 1.395,
+          "tokens_per_s": 56.3,
           "eval_tokens": 71,
-          "load_s": 19.71,
+          "load_s": 0.011,
           "output": "{\"device_id\": \"PUMP-7405\", \"readings_c\": {\"temp_inlet\": 153.5, \"temp_outlet\": 259.0, \"temp_ambient\": 152.6}, \"max_c\": 259.0, \"alert\": true}"
         },
         {
@@ -2866,10 +2866,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 16.087,
-          "tokens_per_s": 55.5,
+          "wall_s": 1.15,
+          "tokens_per_s": 56.6,
           "eval_tokens": 56,
-          "load_s": 14.64,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-3472\", \"readings_c\": {\"temp_outlet\": 18.5, \"temp_inlet\": 26.0}, \"max_c\": 26.0, \"alert\": false}"
         },
         {
@@ -2883,10 +2883,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 16.847,
-          "tokens_per_s": 55.0,
+          "wall_s": 1.498,
+          "tokens_per_s": 56.3,
           "eval_tokens": 77,
-          "load_s": 15.018,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-3386\", \"readings_c\": {\"temp_ambient\": 47.2, \"temp_outlet\": 50.5, \"temp_motor\": 78.8, \"temp_inlet\": 88.7}, \"max_c\": 88.7, \"alert\": false}"
         },
         {
@@ -2900,10 +2900,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 17.729,
-          "tokens_per_s": 54.6,
+          "wall_s": 1.504,
+          "tokens_per_s": 56.1,
           "eval_tokens": 77,
-          "load_s": 15.89,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PLC-4420\", \"readings_c\": {\"temp_outlet\": 55.8, \"temp_ambient\": 23.1, \"temp_inlet\": 54.3, \"temp_motor\": 58.4}, \"max_c\": 58.4, \"alert\": false}"
         },
         {
@@ -2917,10 +2917,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 16.91,
-          "tokens_per_s": 55.1,
+          "wall_s": 1.316,
+          "tokens_per_s": 56.3,
           "eval_tokens": 67,
-          "load_s": 15.251,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PUMP-6109\", \"readings_c\": {\"temp_outlet\": 93.9, \"temp_inlet\": 95.4, \"temp_ambient\": 90.5}, \"max_c\": 95.4, \"alert\": true}"
         },
         {
@@ -2934,10 +2934,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 18.578,
-          "tokens_per_s": 54.7,
+          "wall_s": 1.538,
+          "tokens_per_s": 56.1,
           "eval_tokens": 78,
-          "load_s": 16.717,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"PLC-5278\", \"readings_c\": {\"temp_outlet\": 93.7, \"temp_motor\": 106.5, \"temp_ambient\": 69.6, \"temp_inlet\": 32.5}, \"max_c\": 93.7, \"alert\": true}"
         },
         {
@@ -2951,10 +2951,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.082,
-          "tokens_per_s": 54.0,
+          "wall_s": 1.498,
+          "tokens_per_s": 56.3,
           "eval_tokens": 77,
-          "load_s": 13.22,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-6640\", \"readings_c\": {\"temp_inlet\": 40.2, \"temp_motor\": 56.4, \"temp_ambient\": 61.9, \"temp_outlet\": 48.6}, \"max_c\": 61.9, \"alert\": true}"
         },
         {
@@ -2968,10 +2968,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 15.293,
-          "tokens_per_s": 54.6,
+          "wall_s": 1.292,
+          "tokens_per_s": 56.4,
           "eval_tokens": 66,
-          "load_s": 13.659,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"PUMP-6447\", \"readings_c\": {\"temp_ambient\": -18.3, \"temp_motor\": 27.4, \"temp_outlet\": 85.8}, \"max_c\": 85.8, \"alert\": false}"
         },
         {
@@ -2985,10 +2985,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 16.302,
-          "tokens_per_s": 54.9,
+          "wall_s": 1.292,
+          "tokens_per_s": 56.3,
           "eval_tokens": 66,
-          "load_s": 14.643,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"RTU-9989\", \"readings_c\": {\"temp_inlet\": 26.2, \"temp_motor\": 85.0, \"temp_ambient\": 67.3}, \"max_c\": 85.0, \"alert\": false}"
         },
         {
@@ -3002,10 +3002,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.423,
-          "tokens_per_s": 53.8,
+          "wall_s": 1.287,
+          "tokens_per_s": 56.4,
           "eval_tokens": 66,
-          "load_s": 13.777,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-7865\", \"readings_c\": {\"temp_motor\": 65.4, \"temp_outlet\": 80.1, \"temp_inlet\": 62.0}, \"max_c\": 80.1, \"alert\": true}"
         },
         {
@@ -3019,10 +3019,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 15.94,
-          "tokens_per_s": 55.1,
+          "wall_s": 1.292,
+          "tokens_per_s": 56.3,
           "eval_tokens": 66,
-          "load_s": 14.29,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-3823\", \"readings_c\": {\"temp_inlet\": 82.4, \"temp_motor\": 63.8, \"temp_ambient\": 81.7}, \"max_c\": 82.4, \"alert\": false}"
         },
         {
@@ -3036,10 +3036,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.997,
-          "tokens_per_s": 54.6,
+          "wall_s": 1.348,
+          "tokens_per_s": 56.2,
           "eval_tokens": 67,
-          "load_s": 14.341,
+          "load_s": 0.008,
           "output": "{\"device_id\": \"CNC-1456\", \"readings_c\": {\"temp_inlet\": 77.4, \"temp_outlet\": 33.8, \"temp_ambient\": 90.1}, \"max_c\": 90.1, \"alert\": true}"
         },
         {
@@ -3053,10 +3053,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.077,
-          "tokens_per_s": 53.5,
+          "wall_s": 1.31,
+          "tokens_per_s": 56.1,
           "eval_tokens": 66,
-          "load_s": 13.351,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"RTU-7826\", \"readings_c\": {\"temp_motor\": 40.0, \"temp_ambient\": 32.6, \"temp_outlet\": 55.5}, \"max_c\": 55.5, \"alert\": false}"
         },
         {
@@ -3070,10 +3070,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 14.986,
-          "tokens_per_s": 53.9,
+          "wall_s": 1.337,
+          "tokens_per_s": 55.9,
           "eval_tokens": 66,
-          "load_s": 13.317,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-4665\", \"readings_c\": {\"temp_outlet\": 36.8, \"temp_ambient\": 35.5, \"temp_motor\": 73.1}, \"max_c\": 73.1, \"alert\": false}"
         },
         {
@@ -3087,10 +3087,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 12.145,
-          "tokens_per_s": 55.4,
+          "wall_s": 1.551,
+          "tokens_per_s": 56.2,
           "eval_tokens": 76,
-          "load_s": 10.526,
+          "load_s": 0.006,
           "output": "{\"device_id\": \"GW-3122\", \"readings_c\": {\"temp_inlet\": 82.9, \"temp_ambient\": 26.7, \"temp_outlet\": 94.7, \"temp_motor\": 87.3}, \"max_c\": 94.7, \"alert\": true}"
         },
         {
@@ -3104,10 +3104,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.625,
-          "tokens_per_s": 55.3,
+          "wall_s": 1.578,
+          "tokens_per_s": 56.0,
           "eval_tokens": 77,
-          "load_s": 13.779,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-3645\", \"readings_c\": {\"temp_motor\": 87.0, \"temp_ambient\": 29.4, \"temp_inlet\": 93.2, \"temp_outlet\": 53.3}, \"max_c\": 93.2, \"alert\": true}"
         },
         {
@@ -3121,10 +3121,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": true,
-          "wall_s": 15.724,
-          "tokens_per_s": 56.6,
+          "wall_s": 1.541,
+          "tokens_per_s": 56.1,
           "eval_tokens": 77,
-          "load_s": 13.891,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"RTU-4761\", \"readings_c\": {\"temp_ambient\": 65.6, \"temp_motor\": 61.1, \"temp_outlet\": 59.0, \"temp_inlet\": 77.0}, \"max_c\": 77.0, \"alert\": true}"
         },
         {
@@ -3138,10 +3138,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 17.797,
-          "tokens_per_s": 53.9,
+          "wall_s": 1.411,
+          "tokens_per_s": 56.1,
           "eval_tokens": 67,
-          "load_s": 16.094,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"CNC-6300\", \"readings_c\": {\"temp_ambient\": 22.5, \"temp_outlet\": 71.3, \"temp_inlet\": 95.2}, \"max_c\": 95.2, \"alert\": true}"
         },
         {
@@ -3155,10 +3155,10 @@
           "max_ok": true,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 17.276,
-          "tokens_per_s": 54.5,
+          "wall_s": 1.331,
+          "tokens_per_s": 56.1,
           "eval_tokens": 66,
-          "load_s": 15.612,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"PLC-9670\", \"readings_c\": {\"temp_outlet\": 49.5, \"temp_ambient\": 71.4, \"temp_motor\": 37.7}, \"max_c\": 71.4, \"alert\": true}"
         },
         {
@@ -3172,10 +3172,10 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 18.68,
-          "tokens_per_s": 54.2,
+          "wall_s": 1.562,
+          "tokens_per_s": 55.7,
           "eval_tokens": 77,
-          "load_s": 16.797,
+          "load_s": 0.01,
           "output": "{\"device_id\": \"PLC-7170\", \"readings_c\": {\"temp_ambient\": 58.2, \"temp_outlet\": 86.5, \"temp_inlet\": 79.5, \"temp_motor\": 72.6}, \"max_c\": 86.5, \"alert\": true}"
         },
         {
@@ -3189,10 +3189,10 @@
           "max_ok": false,
           "alert_ok": true,
           "correct": false,
-          "wall_s": 18.963,
-          "tokens_per_s": 47.5,
+          "wall_s": 1.381,
+          "tokens_per_s": 54.1,
           "eval_tokens": 66,
-          "load_s": 17.088,
+          "load_s": 0.009,
           "output": "{\"device_id\": \"CNC-4248\", \"readings_c\": {\"temp_outlet\": 37.5, \"temp_motor\": 62.3, \"temp_ambient\": 62.5}, \"max_c\": 62.5, \"alert\": false}"
         },
         {
@@ -3206,14 +3206,13 @@
           "max_ok": false,
           "alert_ok": false,
           "correct": false,
-          "wall_s": 28.463,
-          "tokens_per_s": 51.8,
+          "wall_s": 1.554,
+          "tokens_per_s": 55.9,
           "eval_tokens": 76,
-          "load_s": 26.444,
+          "load_s": 0.007,
           "output": "{\"device_id\": \"GW-2406\", \"readings_c\": {\"temp_ambient\": 25.8, \"temp_outlet\": 68.1, \"temp_inlet\": 43.9, \"temp_motor\": 26.4}, \"max_c\": 68.1, \"alert\": false}"
         }
       ]
     }
-  ],
-  "warning": "model reloaded mid-run (another Ollama client competing for memory?): qwen3.5:0.8b-bf16, qwen3.5:4b. Latency for these rows is not reliable."
+  ]
 }
